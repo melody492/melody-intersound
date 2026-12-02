@@ -1,14 +1,14 @@
 // automatisch erzeugt von galerie_aktualisieren.py – nicht von Hand bearbeiten
 window.MI_DATEN = {
- "stand": "02.12.2026",
- "gesamt": 6687223,
+ "stand": "03.12.2026",
+ "gesamt": 6687378,
  "anzahl": 58,
  "videos": [
   {
    "id": "EUQQw5IKbGM",
    "band": "Volksbeat",
    "titel": "I spür unterm Weihnachtsbaum",
-   "views": 2407,
+   "views": 2431,
    "datum": "2026-11-29",
    "bild": "bilder/videos/EUQQw5IKbGM.jpg"
   },
@@ -16,7 +16,7 @@ window.MI_DATEN = {
    "id": "LblGpGo5hYs",
    "band": "Läts Fetz",
    "titel": "Scho wieder Höllawind",
-   "views": 9903,
+   "views": 9917,
    "datum": "2026-11-13",
    "bild": "bilder/videos/LblGpGo5hYs.jpg"
   },
@@ -24,7 +24,7 @@ window.MI_DATEN = {
    "id": "qqWIwBqvT4k",
    "band": "Zellberg Duo mit Doris",
    "titel": "Auf der Ofenbank",
-   "views": 20031,
+   "views": 20065,
    "datum": "2026-11-10",
    "bild": "bilder/videos/qqWIwBqvT4k.jpg"
   },
@@ -40,7 +40,7 @@ window.MI_DATEN = {
    "id": "rZynzRAUlUw",
    "band": "Z-Pur",
    "titel": "4 lustige Zillertaler",
-   "views": 53626,
+   "views": 53644,
    "datum": "2026-08-23",
    "bild": "bilder/videos/rZynzRAUlUw.jpg"
   },
@@ -80,7 +80,7 @@ window.MI_DATEN = {
    "id": "3NXlxCiEyRA",
    "band": "Läts Fetz",
    "titel": "Was der Bauer nit kennt frisst er nit",
-   "views": 91977,
+   "views": 91979,
    "datum": "2026-06-19",
    "bild": "bilder/videos/3NXlxCiEyRA.jpg"
   },
@@ -88,7 +88,7 @@ window.MI_DATEN = {
    "id": "PV-I0jY-7E8",
    "band": "ZaitLos",
    "titel": "Heit dauerts mehr",
-   "views": 30839,
+   "views": 30852,
    "datum": "2026-06-09",
    "bild": "bilder/videos/PV-I0jY-7E8.jpg"
   },
@@ -96,7 +96,7 @@ window.MI_DATEN = {
    "id": "8scjs3Lvpuo",
    "band": "Volksbeat",
    "titel": "Nur noch ein Hauch Parfum",
-   "views": 18709,
+   "views": 18717,
    "datum": "2026-05-17",
    "bild": "bilder/videos/8scjs3Lvpuo.jpg"
   },
@@ -120,7 +120,7 @@ window.MI_DATEN = {
    "id": "ZkwjQiTqz9k",
    "band": "JuHe",
    "titel": "Jungzüchter Marsch",
-   "views": 113757,
+   "views": 113747,
    "datum": "2026-02-03",
    "bild": "bilder/videos/ZkwjQiTqz9k.jpg"
   },
@@ -168,7 +168,7 @@ window.MI_DATEN = {
    "id": "IKNhytG-1ko",
    "band": "Halodris",
    "titel": "Des Liad vom Wolf",
-   "views": 130155,
+   "views": 130164,
    "datum": "2025-09-21",
    "bild": "bilder/videos/IKNhytG-1ko.jpg"
   },
@@ -176,7 +176,7 @@ window.MI_DATEN = {
    "id": "sj4GYxqaWJg",
    "band": "Volksbeat",
    "titel": "Wenn du meinst",
-   "views": 91138,
+   "views": 91141,
    "datum": "2025-07-18",
    "bild": "bilder/videos/sj4GYxqaWJg.jpg"
   },
@@ -195,6 +195,14 @@ window.MI_DATEN = {
    "views": 302869,
    "datum": "2025-04-15",
    "bild": "bilder/videos/zhkqsW0d10s.jpg"
+  },
+  {
+   "id": "9uf-YwebcN4",
+   "band": "JuHe",
+   "titel": "Die schlechte Laune isch passé",
+   "views": 34944,
+   "datum": "2025-03-30",
+   "bild": "bilder/videos/9uf-YwebcN4.jpg"
   },
   {
    "id": "-m-sQwCBYc4",
@@ -216,9 +224,17 @@ window.MI_DATEN = {
    "id": "Wfv76wIsk6c",
    "band": "JuHe",
    "titel": "Almleben",
-   "views": 239876,
+   "views": 239894,
    "datum": "2024-09-20",
    "bild": "bilder/videos/Wfv76wIsk6c.jpg"
+  },
+  {
+   "id": "Qwc6GepS9HI",
+   "band": "Zillertal Power",
+   "titel": "Wenn die Berge nicht mehr schweigen",
+   "views": 107423,
+   "datum": "2024-08-31",
+   "bild": "bilder/videos/Qwc6GepS9HI.jpg"
   },
   {
    "id": "QmRREkvaJvI",
@@ -256,7 +272,7 @@ window.MI_DATEN = {
    "id": "EkgVdBwDxpo",
    "band": "JuHe",
    "titel": "A Hoch auf die Faschingszeit",
-   "views": 231549,
+   "views": 231550,
    "datum": "2024-01-11",
    "bild": "bilder/videos/EkgVdBwDxpo.jpg"
   },
@@ -280,7 +296,7 @@ window.MI_DATEN = {
    "id": "DLzRHPXbzE0",
    "band": "Kasermandl Duo",
    "titel": "Das ist Tirol",
-   "views": 128096,
+   "views": 128097,
    "datum": "2023-08-11",
    "bild": "bilder/videos/DLzRHPXbzE0.jpg"
   },
@@ -341,22 +357,6 @@ window.MI_DATEN = {
    "bild": "bilder/videos/0ySwVZV2Bc4.jpg"
   },
   {
-   "id": "XDVR4pw4SIg",
-   "band": "Zillertal Power",
-   "titel": "Fliag Bussal fliag",
-   "views": 108654,
-   "datum": "2022-09-16",
-   "bild": "bilder/videos/XDVR4pw4SIg.jpg"
-  },
-  {
-   "id": "eFhNTa8-PSI",
-   "band": "JuHe",
-   "titel": "Sei guat drauf",
-   "views": 204181,
-   "datum": "2022-08-19",
-   "bild": "bilder/videos/eFhNTa8-PSI.jpg"
-  },
-  {
    "id": "h7fKRiolwqs",
    "band": "Tiroler Partymander",
    "titel": "Ich hab die ganze Nacht",
@@ -381,6 +381,14 @@ window.MI_DATEN = {
    "bild": "bilder/videos/ekS_cw4Ubgg.jpg"
   },
   {
+   "id": "E2EdtRcIYbs",
+   "band": "Marco Spiegl",
+   "titel": "Mit Alice im Kornfeld",
+   "views": 33404,
+   "datum": "2022-06-05",
+   "bild": "bilder/videos/E2EdtRcIYbs.jpg"
+  },
+  {
    "id": "dN3uIxh8itg",
    "band": "Schwarzenstoa Karl",
    "titel": "Der Königsjodler",
@@ -400,7 +408,7 @@ window.MI_DATEN = {
    "id": "rztOTXPjtOY",
    "band": "Tiroler Partymander",
    "titel": "Du bist die Nummer eins",
-   "views": 44923,
+   "views": 44926,
    "datum": "2021-09-27",
    "bild": "bilder/videos/rztOTXPjtOY.jpg"
   },
@@ -416,7 +424,7 @@ window.MI_DATEN = {
    "id": "c4FYOdgd_ww",
    "band": "Kasermandl Duo",
    "titel": "Mädl kannst du Knedl",
-   "views": 289820,
+   "views": 289823,
    "datum": "2021-07-29",
    "bild": "bilder/videos/c4FYOdgd_ww.jpg"
   },
@@ -432,7 +440,7 @@ window.MI_DATEN = {
    "id": "RZVbIXJ4xOY",
    "band": "ZaitLos",
    "titel": "A Fels in der Brandung",
-   "views": 235159,
+   "views": 235160,
    "datum": "2020-10-31",
    "bild": "bilder/videos/RZVbIXJ4xOY.jpg"
   },
@@ -441,32 +449,24 @@ window.MI_DATEN = {
    "band": "Tiroler Partymander",
    "titel": "So a schön’s Panorama",
    "views": 23284,
-   "datum": "2020-08-09",
+   "datum": "",
    "bild": "bilder/videos/snrsPukZxQc.jpg"
   },
   {
-   "id": "E2EdtRcIYbs",
-   "band": "Marco Spiegl",
-   "titel": "Mit Alice im Kornfeld",
-   "views": 33404,
-   "datum": "",
-   "bild": "bilder/videos/E2EdtRcIYbs.jpg"
-  },
-  {
-   "id": "Qwc6GepS9HI",
-   "band": "Zillertal Power",
-   "titel": "Wenn die Berge nicht mehr schweigen",
-   "views": 107410,
-   "datum": "",
-   "bild": "bilder/videos/Qwc6GepS9HI.jpg"
-  },
-  {
-   "id": "9uf-YwebcN4",
+   "id": "eFhNTa8-PSI",
    "band": "JuHe",
-   "titel": "Die schlechte Laune isch passé",
-   "views": 34944,
+   "titel": "Sei guat drauf",
+   "views": 204181,
    "datum": "",
-   "bild": "bilder/videos/9uf-YwebcN4.jpg"
+   "bild": "bilder/videos/eFhNTa8-PSI.jpg"
+  },
+  {
+   "id": "XDVR4pw4SIg",
+   "band": "Zillertal Power",
+   "titel": "Fliag Bussal fliag",
+   "views": 108654,
+   "datum": "",
+   "bild": "bilder/videos/XDVR4pw4SIg.jpg"
   }
  ],
  "demnaechst": [],
