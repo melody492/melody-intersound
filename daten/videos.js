@@ -1,7 +1,7 @@
 // automatisch erzeugt von galerie_aktualisieren.py – nicht von Hand bearbeiten
 window.MI_DATEN = {
  "stand": "04.12.2026",
- "gesamt": 6692332,
+ "gesamt": 6692374,
  "anzahl": 58,
  "videos": [
   {
@@ -101,10 +101,18 @@ window.MI_DATEN = {
    "bild": "bilder/videos/D6Q9R47oRFY.jpg"
   },
   {
+   "id": "S0pzXN5MPlY",
+   "band": "Volksbeat",
+   "titel": "Steck dir a Edelweiß ins Dekolleté",
+   "views": 17085,
+   "datum": "2026-02-10",
+   "bild": "bilder/videos/S0pzXN5MPlY.jpg"
+  },
+  {
    "id": "ZkwjQiTqz9k",
    "band": "JuHe",
    "titel": "Jungzüchter Marsch",
-   "views": 113914,
+   "views": 113910,
    "datum": "2026-02-03",
    "bild": "bilder/videos/ZkwjQiTqz9k.jpg"
   },
@@ -213,6 +221,14 @@ window.MI_DATEN = {
    "bild": "bilder/videos/Wfv76wIsk6c.jpg"
   },
   {
+   "id": "Qwc6GepS9HI",
+   "band": "Zillertal Power",
+   "titel": "Wenn die Berge nicht mehr schweigen",
+   "views": 107501,
+   "datum": "2024-08-31",
+   "bild": "bilder/videos/Qwc6GepS9HI.jpg"
+  },
+  {
    "id": "QmRREkvaJvI",
    "band": "ZaitLos",
    "titel": "I loss di los mei liabes Kind",
@@ -232,7 +248,7 @@ window.MI_DATEN = {
    "id": "9p0BTJd_8V8",
    "band": "Sonnwend",
    "titel": "Die Liab zum Hoamatland",
-   "views": 123444,
+   "views": 123445,
    "datum": "2024-01-27",
    "bild": "bilder/videos/9p0BTJd_8V8.jpg"
   },
@@ -240,7 +256,7 @@ window.MI_DATEN = {
    "id": "3ihiiIgeaqU",
    "band": "Läts Fetz",
    "titel": "Drei Gasthausbriader",
-   "views": 517725,
+   "views": 517737,
    "datum": "2024-01-20",
    "bild": "bilder/videos/3ihiiIgeaqU.jpg"
   },
@@ -344,7 +360,7 @@ window.MI_DATEN = {
    "id": "eFhNTa8-PSI",
    "band": "JuHe",
    "titel": "Sei guat drauf",
-   "views": 204233,
+   "views": 204234,
    "datum": "2022-08-19",
    "bild": "bilder/videos/eFhNTa8-PSI.jpg"
   },
@@ -363,14 +379,6 @@ window.MI_DATEN = {
    "views": 59851,
    "datum": "2022-07-26",
    "bild": "bilder/videos/9ADo3SuhMQ8.jpg"
-  },
-  {
-   "id": "ekS_cw4Ubgg",
-   "band": "Halodris",
-   "titel": "Die alten Zeiten",
-   "views": 627507,
-   "datum": "2022-07-19",
-   "bild": "bilder/videos/ekS_cw4Ubgg.jpg"
   },
   {
    "id": "E2EdtRcIYbs",
@@ -416,7 +424,7 @@ window.MI_DATEN = {
    "id": "c4FYOdgd_ww",
    "band": "Kasermandl Duo",
    "titel": "Mädl kannst du Knedl",
-   "views": 289881,
+   "views": 289883,
    "datum": "2021-07-29",
    "bild": "bilder/videos/c4FYOdgd_ww.jpg"
   },
@@ -424,7 +432,7 @@ window.MI_DATEN = {
    "id": "jW4PN9RFJ1o",
    "band": "ZaitLos",
    "titel": "Hand in Hand",
-   "views": 152001,
+   "views": 152002,
    "datum": "2021-05-28",
    "bild": "bilder/videos/jW4PN9RFJ1o.jpg"
   },
@@ -432,7 +440,7 @@ window.MI_DATEN = {
    "id": "RZVbIXJ4xOY",
    "band": "ZaitLos",
    "titel": "A Fels in der Brandung",
-   "views": 235254,
+   "views": 235256,
    "datum": "2020-10-31",
    "bild": "bilder/videos/RZVbIXJ4xOY.jpg"
   },
@@ -445,26 +453,18 @@ window.MI_DATEN = {
    "bild": "bilder/videos/snrsPukZxQc.jpg"
   },
   {
-   "id": "Qwc6GepS9HI",
-   "band": "Zillertal Power",
-   "titel": "Wenn die Berge nicht mehr schweigen",
-   "views": 107501,
+   "id": "ekS_cw4Ubgg",
+   "band": "Halodris",
+   "titel": "Die alten Zeiten",
+   "views": 627535,
    "datum": "",
-   "bild": "bilder/videos/Qwc6GepS9HI.jpg"
-  },
-  {
-   "id": "S0pzXN5MPlY",
-   "band": "Volksbeat",
-   "titel": "Steck dir a Edelweiß ins Dekolleté",
-   "views": 17085,
-   "datum": "",
-   "bild": "bilder/videos/S0pzXN5MPlY.jpg"
+   "bild": "bilder/videos/ekS_cw4Ubgg.jpg"
   },
   {
    "id": "rZynzRAUlUw",
    "band": "Z-Pur",
    "titel": "4 lustige Zillertaler",
-   "views": 53969,
+   "views": 53968,
    "datum": "",
    "bild": "bilder/videos/rZynzRAUlUw.jpg"
   }
