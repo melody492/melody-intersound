@@ -1,14 +1,14 @@
 // automatisch erzeugt von galerie_aktualisieren.py – nicht von Hand bearbeiten
 window.MI_DATEN = {
- "stand": "13.12.2026",
- "gesamt": 6729646,
+ "stand": "14.12.2026",
+ "gesamt": 6731184,
  "anzahl": 58,
  "videos": [
   {
    "id": "EUQQw5IKbGM",
    "band": "Volksbeat",
    "titel": "I spür unterm Weihnachtsbaum",
-   "views": 3946,
+   "views": 3976,
    "datum": "2026-11-29",
    "bild": "bilder/videos/EUQQw5IKbGM.jpg"
   },
@@ -16,7 +16,7 @@ window.MI_DATEN = {
    "id": "LblGpGo5hYs",
    "band": "Läts Fetz",
    "titel": "Scho wieder Höllawind",
-   "views": 12298,
+   "views": 12365,
    "datum": "2026-11-13",
    "bild": "bilder/videos/LblGpGo5hYs.jpg"
   },
@@ -24,7 +24,7 @@ window.MI_DATEN = {
    "id": "qqWIwBqvT4k",
    "band": "Zellberg Duo mit Doris",
    "titel": "Auf der Ofenbank",
-   "views": 23210,
+   "views": 23269,
    "datum": "2026-11-10",
    "bild": "bilder/videos/qqWIwBqvT4k.jpg"
   },
@@ -32,7 +32,7 @@ window.MI_DATEN = {
    "id": "IavQY7QjuBs",
    "band": "Volksbeat",
    "titel": "Mähdrescher",
-   "views": 15395,
+   "views": 15417,
    "datum": "2026-09-29",
    "bild": "bilder/videos/IavQY7QjuBs.jpg"
   },
@@ -40,23 +40,15 @@ window.MI_DATEN = {
    "id": "rZynzRAUlUw",
    "band": "Z-Pur",
    "titel": "4 lustige Zillertaler",
-   "views": 56619,
+   "views": 56696,
    "datum": "2026-08-23",
    "bild": "bilder/videos/rZynzRAUlUw.jpg"
-  },
-  {
-   "id": "ZIdJzxZH91E",
-   "band": "Sonnwend",
-   "titel": "Fang zu leben an",
-   "views": 7760,
-   "datum": "2026-08-21",
-   "bild": "bilder/videos/ZIdJzxZH91E.jpg"
   },
   {
    "id": "QoCQdyzNlg0",
    "band": "Zellberg Duo mit Doris",
    "titel": "Das Brautlied",
-   "views": 64707,
+   "views": 64777,
    "datum": "2026-08-11",
    "bild": "bilder/videos/QoCQdyzNlg0.jpg"
   },
@@ -64,7 +56,7 @@ window.MI_DATEN = {
    "id": "1tWC7Ana1Hg",
    "band": "Volksbeat",
    "titel": "Für Tirol und für die Berge",
-   "views": 14683,
+   "views": 14701,
    "datum": "2026-07-10",
    "bild": "bilder/videos/1tWC7Ana1Hg.jpg"
   },
@@ -72,111 +64,31 @@ window.MI_DATEN = {
    "id": "oaEEh_7du0w",
    "band": "JuHe",
    "titel": "Boarisch g’spielt und boarisch tanzt",
-   "views": 20494,
+   "views": 20515,
    "datum": "2026-06-26",
    "bild": "bilder/videos/oaEEh_7du0w.jpg"
-  },
-  {
-   "id": "3NXlxCiEyRA",
-   "band": "Läts Fetz",
-   "titel": "Was der Bauer nit kennt frisst er nit",
-   "views": 93295,
-   "datum": "2026-06-19",
-   "bild": "bilder/videos/3NXlxCiEyRA.jpg"
-  },
-  {
-   "id": "PV-I0jY-7E8",
-   "band": "ZaitLos",
-   "titel": "Heit dauerts mehr",
-   "views": 31503,
-   "datum": "2026-06-09",
-   "bild": "bilder/videos/PV-I0jY-7E8.jpg"
-  },
-  {
-   "id": "8scjs3Lvpuo",
-   "band": "Volksbeat",
-   "titel": "Nur noch ein Hauch Parfum",
-   "views": 18944,
-   "datum": "2026-05-17",
-   "bild": "bilder/videos/8scjs3Lvpuo.jpg"
-  },
-  {
-   "id": "D6Q9R47oRFY",
-   "band": "Sonnwend",
-   "titel": "Das A im Alphabet",
-   "views": 19604,
-   "datum": "2026-05-05",
-   "bild": "bilder/videos/D6Q9R47oRFY.jpg"
-  },
-  {
-   "id": "S0pzXN5MPlY",
-   "band": "Volksbeat",
-   "titel": "Steck dir a Edelweiß ins Dekolleté",
-   "views": 17456,
-   "datum": "2026-02-10",
-   "bild": "bilder/videos/S0pzXN5MPlY.jpg"
-  },
-  {
-   "id": "ZkwjQiTqz9k",
-   "band": "JuHe",
-   "titel": "Jungzüchter Marsch",
-   "views": 115389,
-   "datum": "2026-02-03",
-   "bild": "bilder/videos/ZkwjQiTqz9k.jpg"
-  },
-  {
-   "id": "r0jd2vcL2Z4",
-   "band": "Läts Fetz",
-   "titel": "Urgewalten sterben nit aus",
-   "views": 71454,
-   "datum": "2026-01-09",
-   "bild": "bilder/videos/r0jd2vcL2Z4.jpg"
   },
   {
    "id": "761pX0el3u4",
    "band": "Volksbeat",
    "titel": "Ich wünsch mir dich unterm Weihnachtsbaum",
-   "views": 6865,
+   "views": 6886,
    "datum": "2025-12-16",
    "bild": "bilder/videos/761pX0el3u4.jpg"
-  },
-  {
-   "id": "2cVRpkAKoBY",
-   "band": "JuHe",
-   "titel": "A flotter Gruass zur stillen Zeit",
-   "views": 92253,
-   "datum": "2025-12-07",
-   "bild": "bilder/videos/2cVRpkAKoBY.jpg"
-  },
-  {
-   "id": "IJJAQwKBJg4",
-   "band": "JuHe",
-   "titel": "Herzig’s Diandl mein",
-   "views": 16666,
-   "datum": "2025-10-14",
-   "bild": "bilder/videos/IJJAQwKBJg4.jpg"
   },
   {
    "id": "SKxlZeDOTdw",
    "band": "Sonnwend",
    "titel": "Auf oan Hax",
-   "views": 13434,
+   "views": 13438,
    "datum": "2025-09-30",
    "bild": "bilder/videos/SKxlZeDOTdw.jpg"
-  },
-  {
-   "id": "IKNhytG-1ko",
-   "band": "Halodris",
-   "titel": "Des Liad vom Wolf",
-   "views": 132755,
-   "datum": "2025-09-21",
-   "bild": "bilder/videos/IKNhytG-1ko.jpg"
   },
   {
    "id": "sj4GYxqaWJg",
    "band": "Volksbeat",
    "titel": "Wenn du meinst",
-   "views": 91403,
+   "views": 91411,
    "datum": "2025-07-18",
    "bild": "bilder/videos/sj4GYxqaWJg.jpg"
   },
@@ -184,7 +96,7 @@ window.MI_DATEN = {
    "id": "rxTrB3ZWJqA",
    "band": "ZaitLos",
    "titel": "Biker Blues",
-   "views": 129349,
+   "views": 129365,
    "datum": "2025-07-01",
    "bild": "bilder/videos/rxTrB3ZWJqA.jpg"
   },
@@ -192,7 +104,7 @@ window.MI_DATEN = {
    "id": "zhkqsW0d10s",
    "band": "Halodris",
    "titel": "Willst a Halodri sein",
-   "views": 304074,
+   "views": 304103,
    "datum": "2025-04-15",
    "bild": "bilder/videos/zhkqsW0d10s.jpg"
   },
@@ -200,23 +112,15 @@ window.MI_DATEN = {
    "id": "9uf-YwebcN4",
    "band": "JuHe",
    "titel": "Die schlechte Laune isch passé",
-   "views": 35198,
+   "views": 35204,
    "datum": "2025-03-30",
    "bild": "bilder/videos/9uf-YwebcN4.jpg"
-  },
-  {
-   "id": "-m-sQwCBYc4",
-   "band": "Romantik Express",
-   "titel": "Bruader und Schwester",
-   "views": 92879,
-   "datum": "2025-03-14",
-   "bild": "bilder/videos/-m-sQwCBYc4.jpg"
   },
   {
    "id": "nVsMQ19Ee-8",
    "band": "Romantik Express",
    "titel": "Von Herzen gern",
-   "views": 126674,
+   "views": 126676,
    "datum": "2024-11-17",
    "bild": "bilder/videos/nVsMQ19Ee-8.jpg"
   },
@@ -224,7 +128,7 @@ window.MI_DATEN = {
    "id": "Wfv76wIsk6c",
    "band": "JuHe",
    "titel": "Almleben",
-   "views": 241124,
+   "views": 241147,
    "datum": "2024-09-20",
    "bild": "bilder/videos/Wfv76wIsk6c.jpg"
   },
@@ -232,23 +136,15 @@ window.MI_DATEN = {
    "id": "Qwc6GepS9HI",
    "band": "Zillertal Power",
    "titel": "Wenn die Berge nicht mehr schweigen",
-   "views": 108275,
+   "views": 108291,
    "datum": "2024-08-31",
    "bild": "bilder/videos/Qwc6GepS9HI.jpg"
-  },
-  {
-   "id": "QmRREkvaJvI",
-   "band": "ZaitLos",
-   "titel": "I loss di los mei liabes Kind",
-   "views": 34299,
-   "datum": "2024-07-02",
-   "bild": "bilder/videos/QmRREkvaJvI.jpg"
   },
   {
    "id": "CeQypvNVuN0",
    "band": "Halodris",
    "titel": "Wenn’s Arschal brummt",
-   "views": 94144,
+   "views": 94153,
    "datum": "2024-02-23",
    "bild": "bilder/videos/CeQypvNVuN0.jpg"
   },
@@ -256,135 +152,39 @@ window.MI_DATEN = {
    "id": "9p0BTJd_8V8",
    "band": "Sonnwend",
    "titel": "Die Liab zum Hoamatland",
-   "views": 123682,
+   "views": 123689,
    "datum": "2024-01-27",
    "bild": "bilder/videos/9p0BTJd_8V8.jpg"
-  },
-  {
-   "id": "3ihiiIgeaqU",
-   "band": "Läts Fetz",
-   "titel": "Drei Gasthausbriader",
-   "views": 519105,
-   "datum": "2024-01-20",
-   "bild": "bilder/videos/3ihiiIgeaqU.jpg"
-  },
-  {
-   "id": "EkgVdBwDxpo",
-   "band": "JuHe",
-   "titel": "A Hoch auf die Faschingszeit",
-   "views": 232397,
-   "datum": "2024-01-11",
-   "bild": "bilder/videos/EkgVdBwDxpo.jpg"
-  },
-  {
-   "id": "69M8vlvzRYc",
-   "band": "JuHe",
-   "titel": "Richi’s Harmonika Medley",
-   "views": 130723,
-   "datum": "2023-11-26",
-   "bild": "bilder/videos/69M8vlvzRYc.jpg"
-  },
-  {
-   "id": "2tiMBdBJgVY",
-   "band": "Sonnwend",
-   "titel": "Tonz’n Tonz’n Tonz’n",
-   "views": 147369,
-   "datum": "2023-10-11",
-   "bild": "bilder/videos/2tiMBdBJgVY.jpg"
   },
   {
    "id": "DLzRHPXbzE0",
    "band": "Kasermandl Duo",
    "titel": "Das ist Tirol",
-   "views": 128470,
+   "views": 128484,
    "datum": "2023-08-11",
    "bild": "bilder/videos/DLzRHPXbzE0.jpg"
-  },
-  {
-   "id": "_5BRBi8ouOg",
-   "band": "JuHe",
-   "titel": "Auf der Jodleralm",
-   "views": 192288,
-   "datum": "2023-08-03",
-   "bild": "bilder/videos/_5BRBi8ouOg.jpg"
   },
   {
    "id": "ttbSpzSXU5E",
    "band": "Halodris",
    "titel": "Alte koch ma an Schweinsbraten",
-   "views": 174228,
+   "views": 174240,
    "datum": "2023-07-30",
    "bild": "bilder/videos/ttbSpzSXU5E.jpg"
-  },
-  {
-   "id": "u3nsucP6Hes",
-   "band": "ZaitLos",
-   "titel": "Dahoam",
-   "views": 58748,
-   "datum": "2023-07-07",
-   "bild": "bilder/videos/u3nsucP6Hes.jpg"
-  },
-  {
-   "id": "Dns06rc_r9Y",
-   "band": "Sonnwend",
-   "titel": "Fuchs und Has",
-   "views": 209968,
-   "datum": "2023-06-23",
-   "bild": "bilder/videos/Dns06rc_r9Y.jpg"
-  },
-  {
-   "id": "TVAiDCpqFlc",
-   "band": "Romantik Express",
-   "titel": "Dich nie mehr vermissen",
-   "views": 14630,
-   "datum": "2023-01-24",
-   "bild": "bilder/videos/TVAiDCpqFlc.jpg"
-  },
-  {
-   "id": "GP1t_LWVQ7U",
-   "band": "Halodris",
-   "titel": "Mi ziachts heit an Mächzngrund",
-   "views": 365808,
-   "datum": "2022-10-11",
-   "bild": "bilder/videos/GP1t_LWVQ7U.jpg"
   },
   {
    "id": "0ySwVZV2Bc4",
    "band": "Romantik Express",
    "titel": "A neuer Tag, a neues Glück",
-   "views": 176821,
+   "views": 176826,
    "datum": "2022-09-30",
    "bild": "bilder/videos/0ySwVZV2Bc4.jpg"
-  },
-  {
-   "id": "XDVR4pw4SIg",
-   "band": "Zillertal Power",
-   "titel": "Fliag Bussal fliag",
-   "views": 108801,
-   "datum": "2022-09-16",
-   "bild": "bilder/videos/XDVR4pw4SIg.jpg"
-  },
-  {
-   "id": "eFhNTa8-PSI",
-   "band": "JuHe",
-   "titel": "Sei guat drauf",
-   "views": 204561,
-   "datum": "2022-08-19",
-   "bild": "bilder/videos/eFhNTa8-PSI.jpg"
-  },
-  {
-   "id": "h7fKRiolwqs",
-   "band": "Tiroler Partymander",
-   "titel": "Ich hab die ganze Nacht",
-   "views": 40153,
-   "datum": "2022-08-16",
-   "bild": "bilder/videos/h7fKRiolwqs.jpg"
   },
   {
    "id": "9ADo3SuhMQ8",
    "band": "Z-Pur",
    "titel": "Mein Tirol",
-   "views": 59951,
+   "views": 59956,
    "datum": "2022-07-26",
    "bild": "bilder/videos/9ADo3SuhMQ8.jpg"
   },
@@ -392,7 +192,7 @@ window.MI_DATEN = {
    "id": "ekS_cw4Ubgg",
    "band": "Halodris",
    "titel": "Die alten Zeiten",
-   "views": 630993,
+   "views": 631185,
    "datum": "2022-07-19",
    "bild": "bilder/videos/ekS_cw4Ubgg.jpg"
   },
@@ -400,31 +200,15 @@ window.MI_DATEN = {
    "id": "E2EdtRcIYbs",
    "band": "Marco Spiegl",
    "titel": "Mit Alice im Kornfeld",
-   "views": 33424,
+   "views": 33426,
    "datum": "2022-06-05",
    "bild": "bilder/videos/E2EdtRcIYbs.jpg"
-  },
-  {
-   "id": "dN3uIxh8itg",
-   "band": "Schwarzenstoa Karl",
-   "titel": "Der Königsjodler",
-   "views": 5490,
-   "datum": "2022-05-21",
-   "bild": "bilder/videos/dN3uIxh8itg.jpg"
-  },
-  {
-   "id": "Q98b1yO6ajg",
-   "band": "Romantik Express",
-   "titel": "Ich küss dein Herz",
-   "views": 31268,
-   "datum": "2022-01-06",
-   "bild": "bilder/videos/Q98b1yO6ajg.jpg"
   },
   {
    "id": "rztOTXPjtOY",
    "band": "Tiroler Partymander",
    "titel": "Du bist die Nummer eins",
-   "views": 45078,
+   "views": 45083,
    "datum": "2021-09-27",
    "bild": "bilder/videos/rztOTXPjtOY.jpg"
   },
@@ -432,23 +216,15 @@ window.MI_DATEN = {
    "id": "_dtb0YLeQYI",
    "band": "JuHe",
    "titel": "Die Musig von friager",
-   "views": 287568,
+   "views": 287585,
    "datum": "2021-09-20",
    "bild": "bilder/videos/_dtb0YLeQYI.jpg"
-  },
-  {
-   "id": "c4FYOdgd_ww",
-   "band": "Kasermandl Duo",
-   "titel": "Mädl kannst du Knedl",
-   "views": 290313,
-   "datum": "2021-07-29",
-   "bild": "bilder/videos/c4FYOdgd_ww.jpg"
   },
   {
    "id": "jW4PN9RFJ1o",
    "band": "ZaitLos",
    "titel": "Hand in Hand",
-   "views": 152412,
+   "views": 152439,
    "datum": "2021-05-28",
    "bild": "bilder/videos/jW4PN9RFJ1o.jpg"
   },
@@ -456,7 +232,7 @@ window.MI_DATEN = {
    "id": "RZVbIXJ4xOY",
    "band": "ZaitLos",
    "titel": "A Fels in der Brandung",
-   "views": 235887,
+   "views": 235899,
    "datum": "2020-10-31",
    "bild": "bilder/videos/RZVbIXJ4xOY.jpg"
   },
@@ -464,9 +240,233 @@ window.MI_DATEN = {
    "id": "snrsPukZxQc",
    "band": "Tiroler Partymander",
    "titel": "So a schön’s Panorama",
-   "views": 23361,
-   "datum": "2020-08-09",
+   "views": 23367,
+   "datum": "",
    "bild": "bilder/videos/snrsPukZxQc.jpg"
+  },
+  {
+   "id": "c4FYOdgd_ww",
+   "band": "Kasermandl Duo",
+   "titel": "Mädl kannst du Knedl",
+   "views": 290336,
+   "datum": "",
+   "bild": "bilder/videos/c4FYOdgd_ww.jpg"
+  },
+  {
+   "id": "Q98b1yO6ajg",
+   "band": "Romantik Express",
+   "titel": "Ich küss dein Herz",
+   "views": 31268,
+   "datum": "",
+   "bild": "bilder/videos/Q98b1yO6ajg.jpg"
+  },
+  {
+   "id": "dN3uIxh8itg",
+   "band": "Schwarzenstoa Karl",
+   "titel": "Der Königsjodler",
+   "views": 5491,
+   "datum": "",
+   "bild": "bilder/videos/dN3uIxh8itg.jpg"
+  },
+  {
+   "id": "h7fKRiolwqs",
+   "band": "Tiroler Partymander",
+   "titel": "Ich hab die ganze Nacht",
+   "views": 40155,
+   "datum": "",
+   "bild": "bilder/videos/h7fKRiolwqs.jpg"
+  },
+  {
+   "id": "eFhNTa8-PSI",
+   "band": "JuHe",
+   "titel": "Sei guat drauf",
+   "views": 204583,
+   "datum": "",
+   "bild": "bilder/videos/eFhNTa8-PSI.jpg"
+  },
+  {
+   "id": "XDVR4pw4SIg",
+   "band": "Zillertal Power",
+   "titel": "Fliag Bussal fliag",
+   "views": 108809,
+   "datum": "",
+   "bild": "bilder/videos/XDVR4pw4SIg.jpg"
+  },
+  {
+   "id": "GP1t_LWVQ7U",
+   "band": "Halodris",
+   "titel": "Mi ziachts heit an Mächzngrund",
+   "views": 365829,
+   "datum": "",
+   "bild": "bilder/videos/GP1t_LWVQ7U.jpg"
+  },
+  {
+   "id": "TVAiDCpqFlc",
+   "band": "Romantik Express",
+   "titel": "Dich nie mehr vermissen",
+   "views": 14630,
+   "datum": "",
+   "bild": "bilder/videos/TVAiDCpqFlc.jpg"
+  },
+  {
+   "id": "Dns06rc_r9Y",
+   "band": "Sonnwend",
+   "titel": "Fuchs und Has",
+   "views": 209976,
+   "datum": "",
+   "bild": "bilder/videos/Dns06rc_r9Y.jpg"
+  },
+  {
+   "id": "u3nsucP6Hes",
+   "band": "ZaitLos",
+   "titel": "Dahoam",
+   "views": 58758,
+   "datum": "",
+   "bild": "bilder/videos/u3nsucP6Hes.jpg"
+  },
+  {
+   "id": "_5BRBi8ouOg",
+   "band": "JuHe",
+   "titel": "Auf der Jodleralm",
+   "views": 192307,
+   "datum": "",
+   "bild": "bilder/videos/_5BRBi8ouOg.jpg"
+  },
+  {
+   "id": "2tiMBdBJgVY",
+   "band": "Sonnwend",
+   "titel": "Tonz’n Tonz’n Tonz’n",
+   "views": 147379,
+   "datum": "",
+   "bild": "bilder/videos/2tiMBdBJgVY.jpg"
+  },
+  {
+   "id": "69M8vlvzRYc",
+   "band": "JuHe",
+   "titel": "Richi’s Harmonika Medley",
+   "views": 130746,
+   "datum": "",
+   "bild": "bilder/videos/69M8vlvzRYc.jpg"
+  },
+  {
+   "id": "EkgVdBwDxpo",
+   "band": "JuHe",
+   "titel": "A Hoch auf die Faschingszeit",
+   "views": 232434,
+   "datum": "",
+   "bild": "bilder/videos/EkgVdBwDxpo.jpg"
+  },
+  {
+   "id": "3ihiiIgeaqU",
+   "band": "Läts Fetz",
+   "titel": "Drei Gasthausbriader",
+   "views": 519149,
+   "datum": "",
+   "bild": "bilder/videos/3ihiiIgeaqU.jpg"
+  },
+  {
+   "id": "QmRREkvaJvI",
+   "band": "ZaitLos",
+   "titel": "I loss di los mei liabes Kind",
+   "views": 34305,
+   "datum": "",
+   "bild": "bilder/videos/QmRREkvaJvI.jpg"
+  },
+  {
+   "id": "-m-sQwCBYc4",
+   "band": "Romantik Express",
+   "titel": "Bruader und Schwester",
+   "views": 92883,
+   "datum": "",
+   "bild": "bilder/videos/-m-sQwCBYc4.jpg"
+  },
+  {
+   "id": "IKNhytG-1ko",
+   "band": "Halodris",
+   "titel": "Des Liad vom Wolf",
+   "views": 132844,
+   "datum": "",
+   "bild": "bilder/videos/IKNhytG-1ko.jpg"
+  },
+  {
+   "id": "IJJAQwKBJg4",
+   "band": "JuHe",
+   "titel": "Herzig’s Diandl mein",
+   "views": 16670,
+   "datum": "",
+   "bild": "bilder/videos/IJJAQwKBJg4.jpg"
+  },
+  {
+   "id": "2cVRpkAKoBY",
+   "band": "JuHe",
+   "titel": "A flotter Gruass zur stillen Zeit",
+   "views": 92363,
+   "datum": "",
+   "bild": "bilder/videos/2cVRpkAKoBY.jpg"
+  },
+  {
+   "id": "r0jd2vcL2Z4",
+   "band": "Läts Fetz",
+   "titel": "Urgewalten sterben nit aus",
+   "views": 71479,
+   "datum": "",
+   "bild": "bilder/videos/r0jd2vcL2Z4.jpg"
+  },
+  {
+   "id": "ZkwjQiTqz9k",
+   "band": "JuHe",
+   "titel": "Jungzüchter Marsch",
+   "views": 115536,
+   "datum": "",
+   "bild": "bilder/videos/ZkwjQiTqz9k.jpg"
+  },
+  {
+   "id": "S0pzXN5MPlY",
+   "band": "Volksbeat",
+   "titel": "Steck dir a Edelweiß ins Dekolleté",
+   "views": 17470,
+   "datum": "",
+   "bild": "bilder/videos/S0pzXN5MPlY.jpg"
+  },
+  {
+   "id": "D6Q9R47oRFY",
+   "band": "Sonnwend",
+   "titel": "Das A im Alphabet",
+   "views": 19608,
+   "datum": "",
+   "bild": "bilder/videos/D6Q9R47oRFY.jpg"
+  },
+  {
+   "id": "8scjs3Lvpuo",
+   "band": "Volksbeat",
+   "titel": "Nur noch ein Hauch Parfum",
+   "views": 18952,
+   "datum": "",
+   "bild": "bilder/videos/8scjs3Lvpuo.jpg"
+  },
+  {
+   "id": "PV-I0jY-7E8",
+   "band": "ZaitLos",
+   "titel": "Heit dauerts mehr",
+   "views": 31548,
+   "datum": "",
+   "bild": "bilder/videos/PV-I0jY-7E8.jpg"
+  },
+  {
+   "id": "3NXlxCiEyRA",
+   "band": "Läts Fetz",
+   "titel": "Was der Bauer nit kennt frisst er nit",
+   "views": 93334,
+   "datum": "",
+   "bild": "bilder/videos/3NXlxCiEyRA.jpg"
+  },
+  {
+   "id": "ZIdJzxZH91E",
+   "band": "Sonnwend",
+   "titel": "Fang zu leben an",
+   "views": 7773,
+   "datum": "",
+   "bild": "bilder/videos/ZIdJzxZH91E.jpg"
   }
  ],
  "demnaechst": [],
